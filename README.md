@@ -1,95 +1,80 @@
 # Marchotridyo
 
-Top Graduate of [Institut Teknologi Bandung](https://itb.ac.id) (3.99 / 4.00 CGPA), Informatics '20.
+**Software Development Engineer (L5) · Singapore 🇸🇬**
 
-**Senior Full Stack Engineer — LLM & AI Systems @ [Novo AI](https://heynovo.ai)**
+🎓 **Institut Teknologi Bandung (ITB)** · Informatics '20 · **3.99/4.00 GPA**  
+Graduated **2nd across all faculties** in the Class of 2024.
 
-Building AI-integrated systems that automate insurance claims, pre-authorization, and retrospective case reviews. Previously Technical Lead at MarinaChain, full-stack/mobile/AI at KinderCastle, backend at Live Play Mobile, and full-stack at Pintarnya.
+I build healthcare software for medical coding and tracking the patient journey. Previously, I was a Senior Full Stack Engineer (LLM & AI Systems) at [Novo AI](https://heynovo.ai) and Technical Lead at [MarinaChain](https://marinachain.io).
 
----
+I like building AI agents, developer tools, and occasionally overengineering things inspired by anime.
 
-## What I build
+[Portfolio](https://marchotridyo.com) · [3D Portfolio](https://3d.marchotridyo.com) · [Resume](https://marchotridyo.com/assets/Marchotridyo-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/marchotridyo/) · [Email](mailto:marchotridyo.work@gmail.com)
 
-- **AI & LLM systems** — medical OCR pipelines that understand context (not just read text), agentic workflows aware of ICD-10, ICD-10-PCS, HCPCS, DRG, TOSP, Aetna CPB, and EviCore Cigna guidelines, RAG over vector DBs, and AI-first error triaging wired to Sentry + traces.
-- **Full-stack products** — React / Next.js / Vue on the frontend; Node, Go, Python (FastAPI, Django, Express) on the backend; PostgreSQL, MongoDB, Redis, DynamoDB, Elasticsearch, Milvus for storage.
-- **Mobile apps** — Flutter (Bloc) and React Native, with clean-architecture patterns across data sources, repositories, use cases, and widgets.
-- **Cloud & DevOps** — AWS (EC2, RDS, ElastiCache, Lambda, S3, CloudFront, Amplify), GCP (GKE, Cloud Run), DigitalOcean, Cloudflare, Docker, Kubernetes, CI/CD with GitHub Actions, OpenObserve for observability.
+## Things I build for fun
 
----
+- [**acobot**](https://github.com/acomarcho/acobot) · A personal AI assistant powered by OpenCode with access to your entire computer.
+- [**acocrew**](https://github.com/acomarcho/acocrew) · A Slack-like workspace where teams work with Claude Code and Codex in shared threads. The agents run on one machine, and everyone joins from a browser or phone.
+- [**Personal Portfolio**](https://marchotridyo.com) · A Persona-inspired interactive take on a traditional resume.
+- [**After Class**](https://3d.marchotridyo.com) · A playable 3D portfolio built with Three.js. Explore my work experience and education inside a classroom set in Singapore.
+- [**Persona 5 Chatbot**](https://github.com/acomarcho/persona-5-chatbot) · A recreation of Persona 5's messaging experience with AI-powered conversations, React, and GSAP.
 
-## Selected highlights
+## Open source
 
-### [Novo AI](https://heynovo.ai) — Senior Full Stack Engineer (LLM & AI Systems)
+### [Open WebUI](https://github.com/open-webui/open-webui)
 
-- Researched 10+ OCR models for handwritten medical documents; shipped a context-aware approach that lifted test pass rate from **65% → 90%+**.
-- Built a multi-agent pipeline for insurance claim / pre-auth / retrospective review, handling **1000+ documents daily** (including 50+ page invoices) with medical-guideline awareness.
-- Improved line-item extraction across long invoices — reliable tax/discount distribution without double entries — from **70% → 92.5%** on tests.
-- Shipped an AI-first triage system wiring Sentry, traces, logs, and customer feedback into agent skills, making bug-ticket creation **~10× faster**.
+- Fixed duplicate prompt suggestions freezing the entire page. [#18841](https://github.com/open-webui/open-webui/pull/18841)
+- Fixed missing chat titles when automatic title generation was disabled. [#18761](https://github.com/open-webui/open-webui/pull/18761)
+- Proposed a fix for reasoning tags being misread when a user message contained `<details>` tags. [#18840](https://github.com/open-webui/open-webui/pull/18840) · [Upstream fix](https://github.com/open-webui/open-webui/commit/024f78d3e0cb9f863f0d813a845bf01740ee3194)
+- Proposed a fix for voice input overwriting existing prompts. [#18762](https://github.com/open-webui/open-webui/pull/18762) · [Upstream fix](https://github.com/open-webui/open-webui/commit/00520a96020519cbb8d6b4b6ff32f6623d01ce3f)
+- Proposed a fix for inconsistent dark mode PDF rendering in Notes. [#18757](https://github.com/open-webui/open-webui/pull/18757) · [Upstream fix](https://github.com/open-webui/open-webui/commit/67aa1b028d2f5d3e6bdb200420569a8054e9875a)
 
-### [MarinaChain](https://marinachain.io) — Technical Lead (BE/FE/ML/DevOps)
+### [Accomplish](https://github.com/accomplish-ai/coworker)
 
-- Led a cross-functional team of 4 (FE, BE, ML), ran 1:1s, ran hiring loops, scoped sprint work.
-- Migrated all microservices to AWS (EC2, RDS, ElastiCache, S3, CloudFront, Lambda).
-- Cut monthly AWS billing by **~40%** via right-sizing + EC2/RDS savings plans.
-- Stood up centralized observability across **7+ services** with OpenObserve.
-- Shipped CI/CD for every microservice via GitHub Actions + Docker — **~10× faster** deploys vs manual SSH.
-- Migrated Vue 3 CLI + Babel → Vite: **30% smaller bundle**, **80% faster builds**, fixed 232 ESLint errors along the way.
-- Built MarinaDocs frontend — 6+ pages, DnD filesystem, streaming chatbot events, PDF preview, full Korean/English i18n, headless a11y-first components.
+- Added MiniMax International Coding Plan as a model provider. [#144](https://github.com/accomplish-ai/coworker/pull/144)
+- Added copy-to-clipboard functionality for chat messages. [#156](https://github.com/accomplish-ai/coworker/pull/156)
+- Fixed long URLs breaking message layouts. [#135](https://github.com/accomplish-ai/coworker/pull/135)
+- Contributed the syntax highlighting library choice and end-to-end tests for copyable code blocks. [#182](https://github.com/accomplish-ai/coworker/pull/182) · [Incorporated into #728](https://github.com/accomplish-ai/coworker/pull/728)
 
-### [Live Play Mobile](https://www.liveplaymobile.com/) — Backend Engineer
+### [OpenAI Codex Action](https://github.com/openai/codex-action)
 
-- Sole backend engineer on a live bingo game with complex side-bets, third-party casino integrations, serving **~1k+ concurrent users**.
-- Wrote the math models + Monte Carlo simulations — **>1M rounds simulated in under 10s** — to prove RTP matches casino targets.
-- Shipped game quests generating **$15k+/day** and **$12k+/day** in in-game revenue.
-- Cut DynamoDB monthly cost by **~30%** by tuning RCU/WCU.
-- Made Serverless deploys **~2× faster** via shared Lambda layers and caching.
+- Identified a regression that broke GitHub Actions workflows when optional permission flags were omitted. I proposed a fix, and the maintainer shipped a targeted fix in v1.11. [#115](https://github.com/openai/codex-action/pull/115) · [Upstream fix #116](https://github.com/openai/codex-action/pull/116)
 
-### [KinderCastle Indonesia](https://kindercastle.co.id) — Middle Software Engineer (Full-stack, AI, Mobile)
+## Selected professional work
 
-- Built the Xendit-integrated subscription system (late fees, overtime, leaves, churn) — replaced manual tracking, **~20× operational speedup** across 500+ children daily.
-- Shipped automated daily revenue recognition from child attendances — **500+ journal entries/day**, zero manual input.
-- Built an AI CV parser (vision LLMs) — HR went from **weeks → minutes** on 1000+ CVs.
-- Built an internal RAG + multimodal chatbot for daily staff use.
+### Healthcare & Applied AI
 
-### [Pintarnya](https://pintarnya.com) — Software Engineer (Fullstack)
+- Built AI agents reviewing **1,000+ medical documents daily** for insurance claims and pre-authorization.
+- Built an ICD-10-CM evaluation suite using 254 MIMIC-IV hospital stays, improving recall by **7.3 percentage points** in a paired test on 207 stays.
+- Reduced estimated LLM costs by **88%** across six claims processing steps.
+- Improved the OCR test pass rate for handwritten medical documents from **65% to over 90%**.
+- Improved line-item extraction accuracy from **70% to 92.5%** on tests involving medical invoices of 50+ pages.
 
-- Designed Pintarnya AI CV Review — LLM + OCR + multimodal — serving **~10k CV reviews/month** at low per-CV cost.
-- Migrated frontend from Cloud Run → GKE, **cutting cost by 2×+**.
-- Solved race conditions in money-handling services (Cari Cuan, Cari Promo) and integrated affiliate schemes with Dynata and Toluna.
-- Cut DB load **~8×** via Redis caching + bulk updates.
-- Earlier, tuned Pintarnya's job-search query: DB CPU **90% → <50%** — bridge fix before the Elasticsearch migration.
+### Engineering & Infrastructure
 
----
+- Led four engineers across Indonesia and South Korea at MarinaChain.
+- Consolidated five ClickHouse servers into one on Azure using Terraform, reducing estimated hosting costs by **41%**.
+- Reduced monthly AWS costs by about **40%** and deployment times by roughly **90%** at MarinaChain.
+- Built backend systems supporting **1,000 concurrent players** at Live Play Mobile and simulated over **one million game rounds in under 10 seconds** to verify payout rates.
+- Built an AI resume review service processing about **10,000 resumes monthly** at Pintarnya.
+- Automated subscriptions and accounting for **500+ children** at MainStory, improving operational throughput by roughly **20×**.
 
-## Toolbelt
+## Stack
 
-**Languages** &nbsp;·&nbsp; TypeScript · Go · Python · Dart · Ruby · Haskell
+**Languages** · TypeScript, Python, Go, Dart, Ruby, Haskell
 
-**Frontend** &nbsp;·&nbsp; React · Next.js · Vue 3 · Pinia · TanStack Query · Tailwind · Storybook · Cypress
+**Frontend & Mobile** · React, Next.js, Vue, Three.js, Flutter, React Native
 
-**Backend** &nbsp;·&nbsp; Node (Express) · Go · FastAPI · Django / DRF · SQLAlchemy · Sequelize · Celery
+**Backend** · Node.js, FastAPI, Django, tRPC, Celery
 
-**Mobile** &nbsp;·&nbsp; Flutter (Bloc) · React Native
+**AI** · LLM evaluation, Mastra, LangChain, RAG, OCR, multimodal models
 
-**AI / ML** &nbsp;·&nbsp; OpenAI API · LangChain · ReAct agents · RAG · Milvus · OCR pipelines · multimodal LLMs
+**Data** · PostgreSQL, ClickHouse, Redis, DynamoDB, Elasticsearch, Milvus
 
-**Data** &nbsp;·&nbsp; PostgreSQL · MySQL · MongoDB · DynamoDB · Redis · Elasticsearch
+**Infrastructure** · AWS, Azure, GCP, Terraform, Docker, Kubernetes, OpenTelemetry
 
-**Cloud / DevOps** &nbsp;·&nbsp; AWS · GCP (GKE, Cloud Run) · DigitalOcean · Cloudflare · Docker · Kubernetes · GitHub Actions · Caddy · Nginx · OpenObserve
+## Recognition
 
----
-
-## Side projects
-
-- **Sugarsmith.co** — Shopify + Resend storefront for a Singapore client selling Sanrio macarons.
-- **Daily Wins** — React + Express + Postgres app for tracking daily wins and tomorrow's goals, JWT auth.
-- **KataBaku** — vanilla JS study tool for Indonesian UTBK pronunciation prep.
-- **Psychomotor Vigilance Task Test** — Next.js + Google Sheets API for running and storing PVT tests.
-- **Samuel Cahyawijaya's personal site** — customized al-folio Jekyll template.
-
----
-
-## Elsewhere
-
-- LinkedIn — [marchotridyo](https://www.linkedin.com/in/marchotridyo/)
-- GitHub — [@acomarcho](https://github.com/acomarcho)
+- **ITB Class of 2024** · Ranked 2nd across all faculties, 3.99/4.00 GPA.
+- **COMPFEST 2023** · 5th nationally in the Senior Competitive Programming Contest, qualifying for the ICPC Asia Jakarta Regional.
+- **GarudaHacks 4.0** · Youth Empowerment runner-up.
